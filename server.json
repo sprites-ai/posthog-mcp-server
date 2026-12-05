@@ -3,7 +3,7 @@
   "name": "ai.sprites/posthog",
   "title": "PostHog by Sprites",
   "description": "PostHog for marketing agents: funnels and retention by campaign, beside the ad spend.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/posthog",
   "repository": {
     "url": "https://github.com/sprites-ai/posthog-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/posthog-mcp-server/releases/download/v1.1.0/posthog-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "1fd680545fae95c42327ab08959b2075609db36a4f086a1e0a635a9c088998d0",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
